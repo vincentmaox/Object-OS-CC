@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:04:30",
+  "generated_at": "2026-11-29T09:04:10",
   "count": 119,
   "projects": [
     {
@@ -1189,8 +1189,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "feat(v1.4.0-rc.1): NPAI MCP Server——HeyBuddy 打通一期（监督进程 ELECTRON_RUN_AS_NODE 自拉起纯 Node bundle，四工具 list/search/save 只读快照+落",
-        "date": "2026-11-26"
+        "message": "docs: HeyBuddy 开发须知——NPAI 知识库 MCP 直连接入文档（自包含：连接配置/四工具规格/推荐工作流/排障/验收清单，含 NPAI-TEST 测试环境路径）",
+        "date": "2026-11-28"
       },
       "github_url": "https://github.com/vincentmaox/NPAI-knowledge",
       "cover_image": null,
@@ -1252,7 +1252,7 @@
     {
       "name": "ClaudeCodeProjects__TexasPhilosopher",
       "description": "",
-      "stage": "卡点",
+      "stage": "已归档",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
