@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:30:41",
+  "generated_at": "2026-12-01T10:29:26",
   "count": 119,
   "projects": [
     {
@@ -1189,8 +1189,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: HeyBuddy 开发须知——NPAI 知识库 MCP 直连接入文档（自包含：连接配置/四工具规格/推荐工作流/排障/验收清单，含 NPAI-TEST 测试环境路径）",
-        "date": "2026-11-28"
+        "message": "docs: MCP 联调收官——HeyBuddy 坑收编官方文档（ELECTRON_RUN_AS_NODE 环境继承杀死 exe+flag 路线/免疫双路线/dsh mcp-manager 挂载正道）+ 四模块参考实现文档（登录/远端授权/",
+        "date": "2026-11-30"
       },
       "github_url": "https://github.com/vincentmaox/NPAI-knowledge",
       "cover_image": null,
