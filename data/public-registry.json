@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:19:27",
-  "count": 119,
+  "generated_at": "2026-12-18T19:08:58",
+  "count": 121,
   "projects": [
     {
       "name": "ClaudeCodeProjects__voidarchitect-site",
@@ -1765,6 +1765,20 @@
       ]
     },
     {
+      "name": "ClaudeCodeProjects__mechanics-center",
+      "description": "",
+      "stage": "活跃",
+      "freq_total": null,
+      "freq_suggestion": null,
+      "last_action": null,
+      "github_url": null,
+      "cover_image": null,
+      "product_label": null,
+      "featured": false,
+      "showcase_rank": null,
+      "tech_stack": []
+    },
+    {
       "name": "ClaudeCodeProjects__obsidian manager",
       "description": "",
       "stage": "已归档",
@@ -1796,6 +1810,20 @@
       "tech_stack": [
         "Python"
       ]
+    },
+    {
+      "name": "ClaudeCodeProjects__research",
+      "description": "",
+      "stage": "活跃",
+      "freq_total": null,
+      "freq_suggestion": null,
+      "last_action": null,
+      "github_url": null,
+      "cover_image": null,
+      "product_label": null,
+      "featured": false,
+      "showcase_rank": null,
+      "tech_stack": []
     },
     {
       "name": "ClaudeCodeProjects__resume-voidarchitect",
