@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:04:57",
+  "generated_at": "2026-12-21T11:21:48",
   "count": 122,
   "projects": [
     {
@@ -1425,8 +1425,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "P1: 领域内核与合成数据垂直切片",
-        "date": "2026-12-19"
+        "message": "收盘记录 2026-12-20：P1 交付完毕，下次会话 P2（几何导入）",
+        "date": "2026-12-20"
       },
       "github_url": null,
       "cover_image": null,
