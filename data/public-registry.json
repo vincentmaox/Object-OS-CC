@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T10:58:14",
+  "generated_at": "2026-12-23T09:05:28",
   "count": 122,
   "projects": [
     {
@@ -1099,7 +1099,7 @@
     {
       "name": "ClaudeCodeProjects__AI-Patent",
       "description": "",
-      "stage": "卡点",
+      "stage": "进行中",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
@@ -1189,8 +1189,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: MCP 联调收官——HeyBuddy 坑收编官方文档（ELECTRON_RUN_AS_NODE 环境继承杀死 exe+flag 路线/免疫双路线/dsh mcp-manager 挂载正道）+ 四模块参考实现文档（登录/远端授权/",
-        "date": "2026-11-30"
+        "message": "feat(v1.4.x): 公司大模型个人 Key 端点（MODEL ACCESS/CNPEC-BM）——端点档案归 ModelSettings 远程可推（含多模态开关，公司换非多模态基座不用改码）、个人 Key 存独立键远程永不覆盖、ch",
+        "date": "2026-12-22"
       },
       "github_url": "https://github.com/vincentmaox/NPAI-knowledge",
       "cover_image": null,
@@ -1425,8 +1425,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "P2: 几何导入与场景 A——RVM+ATT / STEP 双入口 + 路径重路由",
-        "date": "2026-12-21"
+        "message": "P3: 工程工作台——研究快照层 + FastAPI + React/Three.js 界面",
+        "date": "2026-12-22"
       },
       "github_url": null,
       "cover_image": null,
