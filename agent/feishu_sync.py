@@ -30,10 +30,28 @@ REGISTRY_FILE = DATA_DIR / "registry.json"
 # Direct-node bypass for lark-cli on Windows. The .cmd shim routes through
 # cmd.exe which mangles double-quotes inside large JSON payloads (interactive
 # cards). Calling node directly with shell=False sidesteps that entirely.
-LARK_CLI_NODE_SCRIPT = Path(
-    "C:/Users/maoxu/AppData/Roaming/npm/node_modules/@larksuite/cli/scripts/run.js"
-)
-NODE_EXE = Path("D:/nodejs/node.exe")
+def _resolve_lark_cli() -> Path:
+    """跨机解析 lark-cli run.js（老机 Roaming\\npm / 新机 D:\\AI-Toolchain\\node）"""
+    candidates = [
+        Path(os.environ.get("USERPROFILE", str(Path.home()))) / "AppData/Roaming/npm/node_modules/@larksuite/cli/scripts/run.js",
+        Path("D:/AI-Toolchain/node/node_modules/@larksuite/cli/scripts/run.js"),
+        Path("C:/Users/maoxu/AppData/Roaming/npm/node_modules/@larksuite/cli/scripts/run.js"),  # 老机兜底
+    ]
+    for c in candidates:
+        if c.exists():
+            return c
+    return candidates[0]  # 找不到返回首选，调用处报错可见
+
+
+def _resolve_node() -> Path:
+    for c in [Path("D:/nodejs/node.exe"), Path("D:/AI-Toolchain/node/node.exe")]:
+        if c.exists():
+            return c
+    return Path("node")  # PATH 兜底
+
+
+LARK_CLI_NODE_SCRIPT = _resolve_lark_cli()
+NODE_EXE = _resolve_node()
 
 # Feishu/Lark CLI wrapper
 class FeishuClient:
