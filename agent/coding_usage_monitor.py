@@ -81,15 +81,43 @@ def _save_state(s: dict) -> None:
 # === Key 获取（从 cc-switch.db, 不打印任何 key 内容） ===
 
 def _provider_keys() -> dict:
-    """按 base_url 匹配返回 {'zhipu': key, 'kimi': [(配置名, key), ...]}。匹配不到返回空串 / 空列表。
+    """按 base_url 匹配返回 {'zhipu': [(配置名, key, 是否当前启用), ...], 'kimi': [...]}。匹配不到返回空列表。
 
     老茅 2026-12-26: "kimi 我应该是双账户"——原来只取第一个匹配到的 Kimi 配置，第二个账户的额度完全没在监控里。
-    现在 Kimi 的每个配置都收（同一个 key 配了两次只算一次），按 CC Switch 里的配置名分别查。
+    排查时发现智谱在 CC Switch 里也是两个不同密钥的配置，同样只查了第一个——驾驶舱上的智谱额度可能不是他正在用的那个账户。
+    现在两家的每个配置都收（同一个 key 配了两次只算一次），带上"是不是 CC Switch 当前启用的"。
     """
-    out = {"zhipu": "", "kimi": []}
+    out = {"zhipu": [], "kimi": []}
     if not CC_SWITCH_DB.exists():
         _log("[keys] cc-switch.db 不存在")
         return out
+    try:
+        db = sqlite3.connect(f"file:{CC_SWITCH_DB}?mode=ro", uri=True)
+        rows = db.execute(
+            "SELECT name, is_current, settings_config FROM providers WHERE app_type='claude'"
+        ).fetchall()
+        seen_zhipu: set[str] = set()
+        seen_kimi: set[str] = set()
+        for (pname, cur, cfg) in rows:
+            try:
+                env = (json.loads(cfg) or {}).get("env", {})
+            except Exception:
+                continue
+            base = (env.get("ANTHROPIC_BASE_URL") or "").lower()
+            token = env.get("ANTHROPIC_AUTH_TOKEN") or env.get("ANTHROPIC_API_KEY") or ""
+            if not token:
+                continue
+            on = bool(cur)
+            if ("bigmodel.cn" in base or "z.ai" in base) and token not in seen_zhipu:
+                seen_zhipu.add(token)
+                out["zhipu"].append(((pname or "智谱").strip() or "智谱", token, on))
+            elif ("kimi.com" in base or "moonshot" in base) and token not in seen_kimi:
+                seen_kimi.add(token)
+                out["kimi"].append(((pname or "Kimi").strip() or "Kimi", token, on))
+        db.close()
+    except Exception as e:
+        _log(f"[keys] db read error: {e}")
+    return out
     try:
         db = sqlite3.connect(f"file:{CC_SWITCH_DB}?mode=ro", uri=True)
         rows = db.execute(
@@ -282,19 +310,27 @@ def main() -> int:
     state = _load_state()
     now_ts = time.time()
 
-    targets: list[tuple[str, str, object]] = [("智谱", keys["zhipu"], query_zhipu)]
-    targets += [(name, token, query_kimi) for name, token in keys["kimi"]]
+    # 同一家有多个配置时: 名字用"智谱""智谱 2"…; 当前启用的那个标出来
+    def _label(items: list, family: str) -> list[tuple[str, str, bool, str]]:
+        seen = 0
+        out = []
+        for cfg_name, token, on in items:
+            seen += 1
+            out.append((family if seen == 1 else f"{family} {seen}", cfg_name, on, token))
+        return out
+
+    targets = [(label, token, query_zhipu, on, cfg) for label, cfg, on, token in _label(keys["zhipu"], "智谱")]
+    targets += [(label, token, query_kimi, on, cfg) for label, cfg, on, token in _label(keys["kimi"], "Kimi")]
+    if not keys["zhipu"]:
+        report.append("**智谱**: (未在 CC Switch 匹配到 key)")
     if not keys["kimi"]:
         report.append("**Kimi**: (未在 CC Switch 匹配到 key)")
-    for name, token, fn in targets:
-        if not token:
-            report.append(f"**{name}**: (未在 CC Switch 匹配到 key)")
-            continue
+    for name, token, fn, on, cfg_name in targets:
         windows = fn(token)
         if not windows:
             report.append(f"**{name}**: 查询失败/无数据")
             continue
-        snapshot_providers.append({"name": name, "windows": windows})
+        snapshot_providers.append({"name": name, "current": on, "config": cfg_name, "windows": windows})
         parts = [f"**{name}**: " + " | ".join(
             f"{w['window']} {w['pct']}%(重置 {w['reset']})" for w in windows)]
         report.extend(parts)
