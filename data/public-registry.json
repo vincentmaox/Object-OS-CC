@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:09:36",
+  "generated_at": "2026-12-26T09:20:26",
   "count": 125,
   "projects": [
     {
@@ -1783,7 +1783,7 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "fix: E0631 nodejs_dir 类型修复——v0.7.14 编译打包安装完成",
+        "message": "docs: v0.2.5 分组与执行键存档",
         "date": "2026-12-25"
       },
       "github_url": "https://github.com/vincentmaox/hermes-desktop",
@@ -1928,12 +1928,12 @@
     {
       "name": "ClaudeCodeProjects__voidos",
       "description": "",
-      "stage": "活跃",
+      "stage": "进行中",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "chore: gitignore egg-info",
-        "date": "2026-12-24"
+        "message": "feat: v0.2.5 右键菜单、会话分组与开工方式、执行键",
+        "date": "2026-12-25"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
