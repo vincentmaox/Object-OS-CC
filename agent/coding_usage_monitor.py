@@ -80,18 +80,23 @@ def _save_state(s: dict) -> None:
 
 # === Key 获取（从 cc-switch.db, 不打印任何 key 内容） ===
 
-def _provider_keys() -> dict[str, str]:
-    """按 base_url 匹配返回 {'zhipu': key, 'kimi': key}。匹配不到返回空串。"""
-    out = {"zhipu": "", "kimi": ""}
+def _provider_keys() -> dict:
+    """按 base_url 匹配返回 {'zhipu': key, 'kimi': [(配置名, key), ...]}。匹配不到返回空串 / 空列表。
+
+    老茅 2026-12-26: "kimi 我应该是双账户"——原来只取第一个匹配到的 Kimi 配置，第二个账户的额度完全没在监控里。
+    现在 Kimi 的每个配置都收（同一个 key 配了两次只算一次），按 CC Switch 里的配置名分别查。
+    """
+    out = {"zhipu": "", "kimi": []}
     if not CC_SWITCH_DB.exists():
         _log("[keys] cc-switch.db 不存在")
         return out
     try:
         db = sqlite3.connect(f"file:{CC_SWITCH_DB}?mode=ro", uri=True)
         rows = db.execute(
-            "SELECT settings_config FROM providers WHERE app_type='claude'"
+            "SELECT name, settings_config FROM providers WHERE app_type='claude'"
         ).fetchall()
-        for (cfg,) in rows:
+        seen_kimi: set[str] = set()
+        for (pname, cfg) in rows:
             try:
                 env = (json.loads(cfg) or {}).get("env", {})
             except Exception:
@@ -102,8 +107,9 @@ def _provider_keys() -> dict[str, str]:
                 continue
             if ("bigmodel.cn" in base or "z.ai" in base) and not out["zhipu"]:
                 out["zhipu"] = token
-            elif ("kimi.com" in base or "moonshot" in base) and not out["kimi"]:
-                out["kimi"] = token
+            elif ("kimi.com" in base or "moonshot" in base) and token not in seen_kimi:
+                seen_kimi.add(token)
+                out["kimi"].append(((pname or "Kimi").strip() or "Kimi", token))
         db.close()
     except Exception as e:
         _log(f"[keys] db read error: {e}")
@@ -276,8 +282,11 @@ def main() -> int:
     state = _load_state()
     now_ts = time.time()
 
-    for name, token, fn in (("智谱", keys["zhipu"], query_zhipu),
-                            ("Kimi", keys["kimi"], query_kimi)):
+    targets: list[tuple[str, str, object]] = [("智谱", keys["zhipu"], query_zhipu)]
+    targets += [(name, token, query_kimi) for name, token in keys["kimi"]]
+    if not keys["kimi"]:
+        report.append("**Kimi**: (未在 CC Switch 匹配到 key)")
+    for name, token, fn in targets:
         if not token:
             report.append(f"**{name}**: (未在 CC Switch 匹配到 key)")
             continue
