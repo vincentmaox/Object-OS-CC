@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:20:26",
+  "generated_at": "2026-12-27T09:24:16",
   "count": 125,
   "projects": [
     {
@@ -711,7 +711,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -728,7 +728,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -745,7 +745,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -762,7 +762,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -779,7 +779,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -868,7 +868,7 @@
         "message": "fix(mobile): stack training chat stats panel below chat on phone screens",
         "date": "2026-10-12"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/LoveMentor",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -941,7 +941,7 @@
         "message": "fix: 添加开始/继续游戏选择界面+修复存档加载导致景点无法进入的bug+修复mp字段缺失",
         "date": "2026-07-07"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/donut-odyssey",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1047,7 +1047,7 @@
         "message": "init: 提示词工程 + 配套材料 + 记忆固化四件套",
         "date": "2026-07-04"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/my-bucket-list",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1226,7 +1226,7 @@
         "message": "chore: gitignore .playwright-mcp cache dir",
         "date": "2026-07-20"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/Private-Wealth-AI-Steward",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1435,7 +1435,7 @@
     {
       "name": "ClaudeCodeProjects__ai-mechanics",
       "description": "",
-      "stage": "进行中",
+      "stage": "卡点",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
@@ -1478,7 +1478,7 @@
         "message": "docs: quick progress index in PROJECT_LOG + update CLAUDE.md status to v0.4.4",
         "date": "2026-09-19"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-ocr-tool",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1522,7 +1522,7 @@
         "message": "init: 虚空藏经阁 P1 MVP - scanner/extractor/injector 三件套跑通 + 12 条经验入库",
         "date": "2026-07-25"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-self-evolution",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1558,7 +1558,7 @@
         "message": "feat: C4 云端 CI/CD — GitHub Actions 构建推送 GHCR + SSH 滚动部署",
         "date": "2026-09-24"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/ai-skin-system",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1610,7 +1610,7 @@
         "message": "init: 项目骨架 + 50+ 模型价目表 + SQLite 记账本",
         "date": "2026-07-24"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/at-token-cost",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1766,15 +1766,19 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "Initial archive: 方舟第30期 Hermes Agent 众测项目存档",
-        "date": "2026-06-26"
+        "message": "refactor(webapp): let the type checker see a noted login has an id",
+        "date": "2026-12-24"
       },
-      "github_url": null,
+      "github_url": "https://github.com/NousResearch/hermes-agent",
       "cover_image": null,
       "product_label": null,
       "featured": false,
       "showcase_rank": null,
-      "tech_stack": []
+      "tech_stack": [
+        "Node.js",
+        "Python",
+        "Docker"
+      ]
     },
     {
       "name": "ClaudeCodeProjects__hermes-desktop",
@@ -1783,8 +1787,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: v0.2.5 分组与执行键存档",
-        "date": "2026-12-25"
+        "message": "docs: v0.3.4 存档",
+        "date": "2026-12-26"
       },
       "github_url": "https://github.com/vincentmaox/hermes-desktop",
       "cover_image": null,
@@ -1800,7 +1804,7 @@
     {
       "name": "ClaudeCodeProjects__mechanics-center",
       "description": "",
-      "stage": "活跃",
+      "stage": "停滞",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": null,
@@ -1835,7 +1839,7 @@
         "message": "Initial MVP: Upwork x GitHub Trending matcher",
         "date": "2026-06-08"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/product-idea-agent",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1847,7 +1851,7 @@
     {
       "name": "ClaudeCodeProjects__research",
       "description": "",
-      "stage": "活跃",
+      "stage": "停滞",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": null,
@@ -1898,7 +1902,7 @@
         "message": "docs: v0.7 经验层验收记录 + v0.9 评估基座与首条基线记录",
         "date": "2026-09-17"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/void-brain",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1928,12 +1932,12 @@
     {
       "name": "ClaudeCodeProjects__voidos",
       "description": "",
-      "stage": "进行中",
+      "stage": "活跃",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "feat: v0.2.5 右键菜单、会话分组与开工方式、执行键",
-        "date": "2026-12-25"
+        "message": "docs: v0.3.4 开发日志、追踪表（含本地知识库建设的盘点与待定事项）、验收标准",
+        "date": "2026-12-26"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
