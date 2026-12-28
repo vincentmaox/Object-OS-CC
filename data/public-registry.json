@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:24:16",
+  "generated_at": "2026-12-28T09:09:21",
   "count": 125,
   "projects": [
     {
@@ -1174,8 +1174,11 @@
       "stage": "活跃",
       "freq_total": null,
       "freq_suggestion": null,
-      "last_action": null,
-      "github_url": null,
+      "last_action": {
+        "message": "初始化 HeyBuddy 仓库：方案文档、配置模板、启动器、技能、品牌素材与对 dsh 桌面端的定制补丁",
+        "date": "2026-12-27"
+      },
+      "github_url": "https://github.com/vincentmaox/heybuddy",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1787,8 +1790,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: v0.3.4 存档",
-        "date": "2026-12-26"
+        "message": "docs: 对话存档（老茅六条回复、HeyBuddy 仓库清理、凭据保险库）",
+        "date": "2026-12-27"
       },
       "github_url": "https://github.com/vincentmaox/hermes-desktop",
       "cover_image": null,
@@ -1932,12 +1935,12 @@
     {
       "name": "ClaudeCodeProjects__voidos",
       "description": "",
-      "stage": "活跃",
+      "stage": "进行中",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: v0.3.4 开发日志、追踪表（含本地知识库建设的盘点与待定事项）、验收标准",
-        "date": "2026-12-26"
+        "message": "docs: 12-27 夜收尾——默认模式已切 bypass、应用图标换成无脚方鸟（v0.3.5 待装机）、后续顺序重排",
+        "date": "2026-12-27"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
