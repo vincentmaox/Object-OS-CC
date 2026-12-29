@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T09:09:21",
+  "generated_at": "2026-12-29T09:07:55",
   "count": 125,
   "projects": [
     {
@@ -1116,14 +1116,14 @@
     {
       "name": "ClaudeCodeProjects__AI-Screen-Record",
       "description": "",
-      "stage": "卡点",
+      "stage": "进行中",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
         "message": "fix: redirect Chromium userData to portable dir (three-zeros compliance)",
         "date": "2026-09-27"
       },
-      "github_url": null,
+      "github_url": "https://github.com/vincentmaox/AI-Screen-Record",
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1239,20 +1239,6 @@
       ]
     },
     {
-      "name": "ClaudeCodeProjects__Screen-Record",
-      "description": "",
-      "stage": "活跃",
-      "freq_total": null,
-      "freq_suggestion": null,
-      "last_action": null,
-      "github_url": null,
-      "cover_image": null,
-      "product_label": null,
-      "featured": false,
-      "showcase_rank": null,
-      "tech_stack": []
-    },
-    {
       "name": "ClaudeCodeProjects__TexasPhilosopher",
       "description": "",
       "stage": "已归档",
@@ -1300,16 +1286,24 @@
     {
       "name": "ClaudeCodeProjects__ai-ResumeDx",
       "description": "",
-      "stage": "活跃",
+      "stage": "进行中",
       "freq_total": null,
       "freq_suggestion": null,
-      "last_action": null,
-      "github_url": null,
+      "last_action": {
+        "message": "feat(kb): 黑话词典第二批100条（AI应用落地/FDE工程视角）+ 交叉校验脚本 + 别名冲突裁决（Agent Skills归Skills）",
+        "date": "2026-11-05"
+      },
+      "github_url": "https://github.com/vincentmaox/ResumeDx",
       "cover_image": null,
       "product_label": null,
       "featured": false,
       "showcase_rank": null,
-      "tech_stack": []
+      "tech_stack": [
+        "Node.js",
+        "Next.js",
+        "React",
+        "Tailwind"
+      ]
     },
     {
       "name": "ClaudeCodeProjects__ai-cnpdc-structure",
@@ -1786,7 +1780,7 @@
     {
       "name": "ClaudeCodeProjects__hermes-desktop",
       "description": "",
-      "stage": "进行中",
+      "stage": "卡点",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
@@ -1822,6 +1816,20 @@
       "name": "ClaudeCodeProjects__obsidian manager",
       "description": "",
       "stage": "已归档",
+      "freq_total": null,
+      "freq_suggestion": null,
+      "last_action": null,
+      "github_url": null,
+      "cover_image": null,
+      "product_label": null,
+      "featured": false,
+      "showcase_rank": null,
+      "tech_stack": []
+    },
+    {
+      "name": "ClaudeCodeProjects__obsidian-manager",
+      "description": "",
+      "stage": "活跃",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": null,
@@ -1939,8 +1947,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: 12-27 夜收尾——默认模式已切 bypass、应用图标换成无脚方鸟（v0.3.5 待装机）、后续顺序重排",
-        "date": "2026-12-27"
+        "message": "docs: 每日计划机制立项+收尾记录；_dsh_research残片归档登记",
+        "date": "2026-12-29"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
