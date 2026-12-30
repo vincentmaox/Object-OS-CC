@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T09:07:55",
+  "generated_at": "2026-12-30T09:03:22",
   "count": 125,
   "projects": [
     {
@@ -486,7 +486,7 @@
     {
       "name": "01_Project__20260207_RUNNINGHUB",
       "description": "",
-      "stage": "停滞",
+      "stage": "活跃",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": null,
@@ -1116,7 +1116,7 @@
     {
       "name": "ClaudeCodeProjects__AI-Screen-Record",
       "description": "",
-      "stage": "进行中",
+      "stage": "卡点",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
@@ -1286,7 +1286,7 @@
     {
       "name": "ClaudeCodeProjects__ai-ResumeDx",
       "description": "",
-      "stage": "进行中",
+      "stage": "卡点",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
@@ -1947,8 +1947,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "docs: 每日计划机制立项+收尾记录；_dsh_research残片归档登记",
-        "date": "2026-12-29"
+        "message": "feat(night): cc_dev回流卡（夜战开发线进voidos单聊）+挖矿提示词按老茅校准（核心业务相关/宁缺毋滥）+长程任务优化v2方案（Poteto融合41E/F/G）",
+        "date": "2026-12-30"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
