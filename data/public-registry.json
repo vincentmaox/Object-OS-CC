@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:03:22",
+  "generated_at": "2026-12-31T09:02:18",
   "count": 125,
   "projects": [
     {
@@ -358,7 +358,7 @@
     {
       "name": "01_Project__20260201_Qoder",
       "description": "",
-      "stage": "停滞",
+      "stage": "活跃",
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": null,
@@ -711,7 +711,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": "https://github.com/vincentmaox/ai-skin-system",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -724,11 +724,8 @@
       "stage": "卡点",
       "freq_total": null,
       "freq_suggestion": null,
-      "last_action": {
-        "message": "Merge remote-tracking branch 'origin/main'",
-        "date": "2026-07-01"
-      },
-      "github_url": "https://github.com/vincentmaox/ai-skin-system",
+      "last_action": null,
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -745,7 +742,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": "https://github.com/vincentmaox/ai-skin-system",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -762,7 +759,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": "https://github.com/vincentmaox/ai-skin-system",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -779,7 +776,7 @@
         "message": "Merge remote-tracking branch 'origin/main'",
         "date": "2026-07-01"
       },
-      "github_url": "https://github.com/vincentmaox/ai-skin-system",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1248,7 +1245,7 @@
         "message": "chore: add v2-current-state screenshot",
         "date": "2026-07-20"
       },
-      "github_url": "https://github.com/vincentmaox/Texas-Philosopher",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1495,7 +1492,7 @@
         "message": "chore: clean build warnings",
         "date": "2026-06-01"
       },
-      "github_url": "https://github.com/vincentmaox/MailForge-AI",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1707,7 +1704,7 @@
         "message": "chore: 内部调查日志与 memory 移出仓库",
         "date": "2026-05-20"
       },
-      "github_url": "https://github.com/Ceeon/claude-channel-feishu",
+      "github_url": null,
       "cover_image": null,
       "product_label": null,
       "featured": false,
@@ -1947,8 +1944,8 @@
       "freq_total": null,
       "freq_suggestion": null,
       "last_action": {
-        "message": "feat(night): cc_dev回流卡（夜战开发线进voidos单聊）+挖矿提示词按老茅校准（核心业务相关/宁缺毋滥）+长程任务优化v2方案（Poteto融合41E/F/G）",
-        "date": "2026-12-30"
+        "message": "docs: 12-31 凌晨收工盘点——十一片交付、两个包、调度这条线的现状; 路线图里调度那行同步",
+        "date": "2026-12-31"
       },
       "github_url": "https://github.com/vincentmaox/voidos",
       "cover_image": null,
